@@ -1,0 +1,8 @@
+{
+  "name": "AceAnalysis: Tennis AI Coach",
+  "description": "An advanced AI-powered tennis coaching platform that analyzes your match footage or practice sessions to provide professional technique critiques and tactical advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
